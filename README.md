@@ -1,3 +1,4 @@
+[kyrovert.com](https://kyrovert.com)
 - Born in 2001
 - Programmer since 2019
 - Artist since childhood (more professionally since 2021)
